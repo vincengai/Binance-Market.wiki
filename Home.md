@@ -39,6 +39,7 @@ Welcome to the FullStack-Project- wiki!
 | --------------- |:-------------------:| --------------------:|
 |`id`	          | integer	        | not null, primary key|
 |`type`  	  | string	        | not null, indexed    |
+|`price `	  | string	        | not null             |
 |`address `	  | string	        | not null             |
 |`city `	  | string	        | not null             |
 |`state `	  | string	        | not null             |
