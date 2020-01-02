@@ -32,3 +32,21 @@ Welcome to the FullStack-Project- wiki!
 * `author_id` references users
 * `business_id` references businesses
 * reviews belongs_to `users` and `businesses`
+
+# `Business`
+
+| column name     | data type		|details	       |
+| --------------- |:-------------------:| --------------------:|
+|`id`	          | integer	        | not null, primary key|
+|`type`  	  | string	        | not null, indexed    |
+|`address `	  | string	        | not null             |
+|`city `	  | string	        | not null             |
+|`state `	  | string	        | not null             |
+|`author_id`      | string	        | not null, indexed, unique |
+|`created_at`	  | datetime	        | not null             |
+|`updated_at`  	  | datetime	        | not null             |   
+
+* index on `author_id, business_id`
+* `author_id` references users
+* `business_id` references businesses
+* reviews belongs_to `users` and `businesses`
