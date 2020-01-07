@@ -15,10 +15,14 @@
 
   * `/dashboard`
       * `Dashboard`
+      * `TransactionForm`
       * `PortfolioList`
+  *`/coins/:coinId`
+      * `CoinIndex`
+
   * `/users/userId`
       * `ProfileComponent`
-      * `StockIndex`
-         *`StockIndexItem
+      * `CoinIndex`
+          * `CoinIndexItem`
             
  
