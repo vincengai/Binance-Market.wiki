@@ -56,6 +56,6 @@ Welcome to the FullStack-Project- wiki!
 | --------------- |:-----------:| :--------:|
 | `id`            | integer     | null:false, primary key  |
 | `user_id`       | integer     | null: false, foreign key |
-| `stock_id`      | integer     | null: false, foreign key |
+| `coin_id`      | integer     | null: false, foreign key |
 | `created_at`	  | datetime	| null: false |
 | `updated_at`	  | datetime	| null: false |
