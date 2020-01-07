@@ -34,7 +34,7 @@ Welcome to the FullStack-Project- wiki!
 | `id`            |integer      | null:false primary key|
 | `symbol`        | string	| null: false, indexed  |
 | `name`	  | string	| null: false, indexed  |
-| `user_id`       | string      | null: false, foreign key |
+| `user_id`       | integer     | null: false, foreign key |
 | `wallet_address`| string      | null: false |
 | `created_at`	  | datetime	| null: false |
 | `updated_at`	  | datetime	| null: false |
@@ -44,7 +44,7 @@ Welcome to the FullStack-Project- wiki!
 | --------------- |:-----------:| :--------:|
 | `id`            | integer     | null:false, primary key  |
 | `wallet_id`	  | string	| null: false, foreign key |
-| `user_id`       | string      | null: false, foreign key |
+| `user_id`       | integer     | null: false, foreign key |
 | `wallet_address`| string      | null: false |
 | `quantity`      | integer     | null: false |
 | `price`         | float       | null: false |
@@ -55,7 +55,7 @@ Welcome to the FullStack-Project- wiki!
 | Column Name     | Data Type   | Details   |
 | --------------- |:-----------:| :--------:|
 | `id`            | integer     | null:false, primary key  |
-| `user_id`       | string      | null: false, foreign key |
-| `stock_id`      | string      | null: false, foreign key |
+| `user_id`       | integer     | null: false, foreign key |
+| `stock_id`      | integer     | null: false, foreign key |
 | `created_at`	  | datetime	| null: false |
 | `updated_at`	  | datetime	| null: false |
