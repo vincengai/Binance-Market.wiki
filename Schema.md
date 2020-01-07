@@ -51,7 +51,7 @@ Welcome to the FullStack-Project- wiki!
 | `created_at`	  | datetime	| null: false |
 | `updated_at`	  | datetime	| null: false |
 
-# Favorites #
+# Watchlist #
 | Column Name     | Data Type   | Details   |
 | --------------- |:-----------:| :--------:|
 | `id`            | integer     | null:false, primary key  |
