@@ -4,7 +4,7 @@
       * (main component) 
       * `Footer`
 
-Frontend Routes 
+*Frontend Routes 
 
   * `/` (not logged in)
       * Splash Home Page
