@@ -46,6 +46,7 @@ Welcome to the FullStack-Project- wiki!
 | `wallet_id`	  | string	| null: false, foreign key |
 | `user_id`       | integer     | null: false, foreign key |
 | `wallet_address`| string      | null: false |
+| `type`          | string      | null: false |
 | `quantity`      | integer     | null: false |
 | `price`         | float       | null: false |
 | `created_at`	  | datetime	| null: false |
