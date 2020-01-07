@@ -13,7 +13,7 @@ Welcome to the FullStack-Project- wiki!
 | `created_at`	   | datetime	 | null: false |
 | `updated_at`	   | datetime	 | null: false |
 
-# Currencies #
+# Coins #
 
 | Column Name     | Data Type   | Details   |
 | --------------- |:-----------:| :--------:|
