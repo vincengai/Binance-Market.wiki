@@ -4,7 +4,7 @@
       * (main component) 
       * `Footer`
 
-*Frontend Routes 
+* `Frontend Routes`
 
   * `/` (not logged in)
       * Splash Home Page
@@ -20,7 +20,7 @@
   *`/coins/:coinId`
       * `CoinIndex`
 
-  * `/users/userId`
+  * `/users/:userId`
       * `ProfileComponent`
       * `CoinIndex`
           * `CoinIndexItem`
