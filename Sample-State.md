@@ -1,4 +1,5 @@
 # Sample State #
+``` javascript 
 
 {
 entities: {
@@ -42,3 +43,5 @@ entities: {
     },
     session: { currentUserId: 10 }
 }
+
+```
