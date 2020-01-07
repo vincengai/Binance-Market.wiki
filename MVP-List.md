@@ -2,7 +2,7 @@
 
 ** <insert Name here> **, a Binance clone, is a cryptocurrency investment application that allows users to buy, sell, and track their investment portfolio. 
 
-### 1. Hosting on Heroku (1/6/2020) ### 
+### 1. Hosting on Heroku (1/6/2020 0.5 day) ### 
 
 ### 2. New account creation, login, and guest/demo login (1/8/2020, 2 days) ### 
  * Users can sign up, sign in, and log out 
@@ -27,7 +27,10 @@
  * Categorized by different currency markets
  * Seamless UI integration 
 
-### 6. 
+### 6. Watchlist (1/14/2020 1 day)
+ * Logged in users can purchase / sell cryptocurrencies and add coins to their watchlist
+ * Adequate styling
+ * Seamless UI integration 
+ * Smooth intuitive user navigation 
 
-
-### 7. Production README (1/16/2020 1 day )
+### 7. Production README (1/16/2020 0.5 day )
